@@ -1,125 +1,49 @@
 # Muhammad Raheem Khan
 
-## Software Engineer | Java • TypeScript • Python • Distributed Systems & AI
+CS student @ City St George's · Backend & Full-Stack · Distributed Systems · AI Engineering
 
-I am a Computer Science student focused on building **high-performance, scalable systems** across backend engineering, distributed systems, and AI.
-
-My work combines **low-level system design (compilers, networking protocols)** with **modern full-stack development**, giving me a strong foundation in both theory and production-oriented engineering.
-
----
-
-## 🔥 Engineering Profile
-
-- Strong in **Java backend development** (OOP, networking, Spring)
-- Experience building **distributed systems using custom protocols (UDP, P2P)**
-- Full-stack development with **Next.js, React, TypeScript**
-- Solid foundation in **machine learning and neural networks**
-- Consistent practice in **data structures & algorithmic problem solving**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 
 ---
 
-## 🧠 Selected Projects
+## About
 
-### 🚀 Distributed Systems (Java)
+Final-year CS student building production-grade systems — from real-time chat backends to clinical AI tools. I'm comfortable across the stack but at my best designing **backend architecture**: APIs, WebSockets, distributed protocols, and clean service boundaries.
 
-**CRN (Censorship Resistant Network) Node**
-- Built a **peer-to-peer distributed key-value store**
-- Implemented UDP-based communication following an RFC specification
-- Designed logic for:
-  - Node discovery & address propagation
-  - Read / Write / CAS operations
-  - Fault-tolerant message handling
-- Used concurrent data structures for thread-safe execution
+Currently shipping features at **City St George's** (software engineer role) and finishing my dissertation — a real-time chat platform in Spring Boot + STOMP WebSockets.
 
-➡️ *Key Skills:* Distributed Systems, Networking, Concurrency, Protocol Design
+> 🏆 **Top 5 at the NHS Clinical AI Hackathon** — built a FastAPI pipeline to extract, process, and deliver MDT documents as Excel + PDF, judged by NHS and Ministry of Defence.
 
 ---
 
-**LPL Compiler**
-- Developed a compiler for a custom programming language
-- Implemented parsing, grammar rules, and array handling
-- Extended language features (arrays, indexing, expressions)
+## Selected Projects
 
-➡️ *Key Skills:* Compiler Design, Parsing, Language Processing
-
----
-
-### 🌐 Full-Stack Applications
-
-**Kebabscrib (Next.js, TypeScript)**
-- Full-stack restaurant application
-- Focus on **clean UI + scalable structure**
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **CampusHub** | Real-time student chat app with STOMP WebSocket backend, RESTful APIs, and persistent message history | Java · Spring Boot · WebSockets |
+| **NHS Clinical AI Tool** | FastAPI service + Next.js frontend for processing MDT documents into Excel/PDF reports | Python · FastAPI · Next.js |
+| **Kebabscrib** | Full-stack app for a real client (Dubai) — dynamic data fetching, RESTful routes, MongoDB Atlas | Next.js · TypeScript · MongoDB |
+| **CRN Node** | P2P distributed key-value store over UDP with node discovery, CAS ops, and fault-tolerant messaging | Java · UDP · Distributed Systems |
 
 ---
 
-**CampusHub (Frontend + Backend)**
-- Designed full-stack architecture with clear separation of concerns
-- Implemented backend in Java SpringBoot
+## Tech Stack
 
-
-### 🤖 AI / Python
-
-**Neural Network from Scratch**
-- Implemented forward and backpropagation manually
-- Worked with matrix operations and optimisation
-
-➡️ *Focus:* Deep understanding of ML fundamentals
+```
+Languages:   Java · TypeScript · Python · JavaScript · C++
+Backend:     Spring Boot · FastAPI · Node.js · REST · WebSockets
+Frontend:    Next.js · React · Tailwind CSS
+Data:        MongoDB · PostgreSQL · Supabase
+Cloud:       Docker · GitHub Actions · Cloudflare Workers · Vercel
+```
 
 ---
 
-**Computer Vision Projects**
-- Applied image processing and transformation techniques
-- Worked with real-world datasets
+## Open to
 
----
-
-### 🧩 Algorithms & Problem Solving
-
-- Advent of Code + custom algorithm implementations
-- Focus on **efficiency, clarity, and correctness**
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:**  
-Java, Python, TypeScript, JavaScript, C++
-
-**Frontend:**  
-React, Next.js, Tailwind CSS
-
-**Backend:**  
-Node.js, Supabase, REST APIs, Spring Boot
-
-**Databases:**  
-MongoDB, MySQL, Postgresql
-
-**Tools:**  
-Git, Linux, Neovim
-
-**Other:**  
-JavaFX, JDBC
-
----
-
-## 📈 Current Focus
-
-- Advanced **system design & distributed architectures**
-- Building production-ready full-stack applications
-- Deepening expertise in **AI engineering**
-
----
-
-## 🎯 Career Goal
-
-To become a **high-level software engineer** capable of designing and building scalable systems, with long-term focus on **AI-driven infrastructure and distributed systems**.
-
----
-
-## 📫 Contact
-
-- GitHub: https://github.com/RaheemKhan0
-
----
-
-> I build systems with strong fundamentals, scalability, and real-world engineering constraints in mind.
+Backend, full-stack, or software engineering roles (intern / grad) · London  
+📧 muhammadraheemk96@gmail.com · [LinkedIn](https://linkedin.com) · [GitHub](https://github.com/RaheemKhan0)
